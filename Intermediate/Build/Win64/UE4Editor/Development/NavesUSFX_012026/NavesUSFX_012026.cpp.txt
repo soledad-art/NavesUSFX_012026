@@ -1,0 +1,2 @@
+D:\Users\User\Documents\Unreal Projects\NavesUSFX_012026\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_012026\Definitions.NavesUSFX_012026.h
+D:\Users\User\Documents\Unreal Projects\NavesUSFX_012026\Source\NavesUSFX_012026\NavesUSFX_012026.h
