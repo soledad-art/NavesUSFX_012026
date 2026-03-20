@@ -17,7 +17,7 @@ protected:
 
 public:
 	virtual void Tick(float DeltaTime) override;
-
+	virtual void Mover(float DeltaTime);
 private:
 
 	UPROPERTY()

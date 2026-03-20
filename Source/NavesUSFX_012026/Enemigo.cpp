@@ -34,6 +34,10 @@ void AEnemigo::Tick(float DeltaTime)
 {
 	Super::Tick(DeltaTime);
 
+	Mover(DeltaTime);
+}
+void AEnemigo::Mover(float DeltaTime)
+{
 	FVector Posicion = GetActorLocation();
 	Posicion.Y += Velocidad * DeltaTime;
 
